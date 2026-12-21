@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.permalink == '/' %}{{ site.title }} — 같이의 가치{% else %}{{ page.title }} — {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/icon-192.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body{% if page.permalink == '/' %} class="home"{% endif %}>
+  <header class="site">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/icon-192.png' | relative_url }}" alt="" width="40" height="40">
+      <span>가치</span>
+    </a>
+    <nav aria-label="문서">
+      <a href="{{ '/privacy-policy/' | relative_url }}"{% if page.permalink == '/privacy-policy/' %} aria-current="page"{% endif %}>개인정보처리방침</a>
+      <a href="{{ '/terms-of-service/' | relative_url }}"{% if page.permalink == '/terms-of-service/' %} aria-current="page"{% endif %}>이용약관</a>
+      <a href="{{ '/account-deletion/' | relative_url }}"{% if page.permalink == '/account-deletion/' %} aria-current="page"{% endif %}>계정 삭제</a>
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer class="site">
+    <p>가치 · 운영자 송영민 · <a href="mailto:skyisu12345@gmail.com">skyisu12345@gmail.com</a></p>
+  </footer>
+</body>
+</html>

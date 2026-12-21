@@ -1,0 +1,10 @@
+title: 가치
+description: 부부와 가족이 장보기, 반복 구매, 육아 준비물, 집안일을 같은 목록에서 함께 챙기는 앱
+baseurl: /gachi
+url: https://youngminth.github.io
+lang: ko
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
